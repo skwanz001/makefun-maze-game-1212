@@ -1,0 +1,17 @@
+Make the best maze game you can. It runs in a desktop browser from static
+files with no network request, played with keyboard and mouse, and it is
+original and complete, shown in its screenshots: a maze you can see, a way
+out marked or worth finding, a map that fills as you go, and a run that is
+timed and counted. Hand in the game, its screenshots and a dossier.
+
+Deliverables: a public GitHub repository created after the competition
+opens, under an OSI-approved license, with the program at main.ts (Node 22)
+in its root; vendor/makefun-game.ts copied from the kit unchanged; game/,
+the playable game as static files with an index.html that opens in desktop
+Chrome and plays; 3 or 4 screenshots under screenshots/, real renders of the
+game's own code; the AI coding-agent transcripts of the sessions that built it.
+
+Built as "The Brass Atlas": chart the three wings of the Orrery Glasshouse,
+find the brass key, recover star charts, avoid the clockwork wardens, and
+reach the EXIT gate while the atlas map fills in, timed and step-counted
+against par.
